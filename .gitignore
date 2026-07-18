@@ -1,0 +1,12 @@
+# Chặn hoàn toàn thư mục cài đặt phần mềm NodeJS ở ngoài gốc
+nodejs/
+
+# Chặn thư mục node_modules nằm sâu trong dự án web
+duan/web/node_modules/
+
+# Chặn các file rác sinh ra khi chạy code C++ / Python (nếu có)
+*.exe
+*.o
+*.obj
+.vscode/
+__pycache__/
